@@ -1,0 +1,103 @@
+{
+  "workbench.iconTheme": "vscode-icons",
+  "editor.fontSize": 18,
+  "editor.fontFamily": "'FIra Code', 'monospace', monospace, 'Droid Sans Fallback'",
+  "editor.wordWrap": "on",
+  "editor.formatOnPaste": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnPaste": false
+  },
+  "editor.minimap.renderCharacters": false,
+  "update.mode": "none",
+  "update.showReleaseNotes": false,
+  "extensions.autoCheckUpdates": true,
+  "extensions.autoUpdate": false,
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.fontFamily": "Hack Nerd Font",
+  "debug.console.fontSize": 16,
+  "telemetry.telemetryLevel": "off",
+  "window.zoomLevel": 2,
+  "editor.fontLigatures": true,
+  "editor.suggestSelection": "first",
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "emmet.includeLanguages": {
+    "html": "html",
+    "javascript": "javascriptreact"
+  },
+  "files.associations": {
+    "*.js": "javascriptreact"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[terraform]": {
+    "editor.defaultFormatter": "hashicorp.terraform",
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "file"
+  },
+  "[terraform-vars]": {
+    "editor.defaultFormatter": "hashicorp.terraform",
+    "editor.formatOnSave": false,
+    "editor.formatOnSaveMode": "file"
+  },
+  "editor.smoothScrolling": true,
+  "files.trimTrailingWhitespace": true,
+  "workbench.startupEditor": "none",
+  "vsicons.dontShowNewVersionMessage": true,
+  "java.configuration.checkProjectSettingsExclusions": false,
+  "extensions.ignoreRecommendations": true,
+  "python.showStartPage": false,
+  "prettier.printWidth": 360,
+  "python.dataScience.sendSelectionToInteractiveWindow": false,
+  "python.linting.pylintEnabled": true,
+  "python.linting.pylintPath": "${workspaceFolder}/.venv/bin/pylint",
+  "python.formatting.blackPath": "${workspaceFolder}/.venv/bin/black",
+  "python.venvPath": "${workspaceFolder}/.venv",
+  "python.autoComplete.extraPaths": ["${workspaceFolder}"],
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "python.formatting.blackArgs": ["--line-length", "100"],
+  "python.terminal.activateEnvironment": false,
+  "python.formatting.provider": "black",
+  "[go]": {
+    "editor.defaultFormatter": "golang.go"
+  },
+  "snyk.yesWelcomeNotification": false,
+  "snyk.trustedFolders": [],
+  "sonarlint.connectedMode.connections.sonarcloud": [
+    {
+      "organizationKey": "acme-corporation",
+      "connectionId": "linux-vscode-acme-corporation-connection",
+      "disableNotifications": true,
+      "region": "EU"
+    }
+  ],
+  "snyk.folderConfigs": [],
+  "python.analysis.typeCheckingMode": "standard",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.colorTheme": "Shades of Purple (Super Dark)",
+  "vs-kubernetes": {
+    "vs-kubernetes.minikube-show-information-expiration": "2026-10-29T12:41:52.102Z"
+  },
+  "snyk.securityAtInception.autoConfigureSnykMcpServer": true,
+  "snyk.securityAtInception.executionFrequency": "On Code Generation",
+  "sonarlint.automaticAnalysis": true,
+  "sonarlint.focusOnNewCode": false,
+  "makefile.configureOnOpen": true,
+  "snyk.features.codeSecurity": true
+}
