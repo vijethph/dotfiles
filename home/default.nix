@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, user, ... }:
 {
   home.username = "vijeth";
   home.homeDirectory = "/home/vijeth";
@@ -6,6 +6,7 @@
   programs.home-manager.enable = true;
   targets.genericLinux.enable = true;
   imports = [
+    ./secrets.nix
     ./shell.nix
     ./tmux.nix
     ./fonts.nix
@@ -16,5 +17,6 @@
     ./k8s.nix
     ./cli.nix
     ./ssh.nix
+    ./apps.nix
   ];
 }

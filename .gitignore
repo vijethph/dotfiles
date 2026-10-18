@@ -36,3 +36,8 @@ agents/**/*.log
 *.swp
 .DS_Store
 Thumbs.db
+
+# plaintext working copies of secrets
+secrets/*.dec
+secrets/*.dec.*
+secrets/*.plain

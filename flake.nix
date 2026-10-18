@@ -6,26 +6,37 @@
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     omp.url = "github:can1357/oh-my-pi";
   };
   outputs =
     inputs@{ nixpkgs, home-manager, ... }:
     let
+      system = "x86_64-linux";
+      user = "vijeth";
+      pkgs = import nixpkgs {
+        inherit system;
+        config.allowUnfree = true;
+      };
       mkHome =
-        host: home-manager.lib.homeManagerConfiguration {
-          pkgs = import nixpkgs {
-            system = "x86_64-linux";
-            config.allowUnfree = true;
-          };
+        { host, hasSecrets }:
+        home-manager.lib.homeManagerConfiguration {
+          inherit pkgs;
           modules = [ ./home ];
-          extraSpecialArgs = { inherit host inputs; };
+          extraSpecialArgs = {
+            inherit inputs user host hasSecrets;
+            dotfilesDir = "/home/${user}/dotfiles";
+          };
         };
     in
     {
-      homeConfigurations."vijeth@eccentricity" = mkHome "eccentricity";
-      homeConfigurations."vijeth@perspicacity" = mkHome "perspicacity";
-
-      formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt;
+      homeConfigurations = {
+        eccentricity = mkHome { host = "eccentricity"; hasSecrets = false; };
+        perspicacity = mkHome { host = "perspicacity"; hasSecrets = true; };
+        formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt;
+      };
     };
-
 }

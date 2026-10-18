@@ -6,14 +6,16 @@
     enableZshIntegration = true;
     enableBashIntegration = true;
   };
-  settings.user = {
-    name = "vijethph";
-    email = "47169453+vijethph@users.noreply.github.com";
-    init.defaultBranch = "main";
-    pull.rebase = true;
-  }
   programs.git = {
     enable = true;
+    settings = {
+      user = {
+        name = "vijethph";
+        email = "47169453+vijethph@users.noreply.github.com";
+      };
+      init.defaultBranch = "main";
+      pull.rebase = true;
+    };
   };
   home.packages = with pkgs; [
     ripgrep

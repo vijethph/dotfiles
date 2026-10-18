@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+for f in $(git diff --cached --name-only --diff-filter=ACM -- secrets/); do
+  grep -q 'ENC\[AES256_GCM' "$f" || { echo "BLOCKED: $f is not sops-encrypted"; exit 1; }
+done
