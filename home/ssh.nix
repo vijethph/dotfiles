@@ -4,14 +4,14 @@
     enable = true;
     enableDefaultConfig = false;
     includes = [ "~/.ssh/config.d/*" ];
-    matchBlocks = {
-      "github.com" = {
-        identityFile = "~/.ssh/id_ed25519";
-        identitiesOnly = true;
-      };
+    settings = {
       "*" = {
-        serverAliveInterval = 60;
-        addKeysToAgent = "yes";
+        ServerAliveInterval = 60;
+        AddKeysToAgent = "yes";
+      };
+      "github.com" = {
+        IdentityFile = "~/.ssh/id_ed25519";
+        IdentitiesOnly = "yes";
       };
     };
   };

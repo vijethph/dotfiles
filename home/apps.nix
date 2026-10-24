@@ -3,6 +3,7 @@
   home.packages = with pkgs; [
     obsidian
     vlc
+    vscode
   ];
 
   programs.librewolf = {
