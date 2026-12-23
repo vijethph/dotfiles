@@ -41,3 +41,13 @@ Thumbs.db
 secrets/*.dec
 secrets/*.dec.*
 secrets/*.plain
+
+# Referenced locally but not tracked (home/agents.nix, windows/install.ps1)
+agents/claude/CLAUDE.md
+agents/claude/skills/
+agents/opencode/
+agents/omp/models.yml
+agents/pi/
+windows/terminal-settings.json
+windows/Microsoft.PowerShell_profile.ps1
+windows/theme.omp.json
